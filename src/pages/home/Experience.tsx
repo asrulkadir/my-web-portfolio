@@ -25,6 +25,13 @@ const Experience = () => (
               {item.Position} · {item.Company}
             </h3>
             <p className="mt-1.5 text-app-soft">{item.Summary}</p>
+            {item.Highlights && item.Highlights.length > 0 && (
+              <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-app-muted">
+                {item.Highlights.map((h) => (
+                  <li key={h}>{h}</li>
+                ))}
+              </ul>
+            )}
           </div>
         </li>
       ))}

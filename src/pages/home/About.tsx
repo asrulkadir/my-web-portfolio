@@ -9,7 +9,7 @@ const facts = [
   },
   {
     label: "LOCATION",
-    title: "South Sulawesi, Indonesia",
+    title: "Jakarta, Indonesia",
     detail: "Open to remote and hybrid work",
   },
   {
@@ -31,9 +31,11 @@ const About = () => (
       <p className="text-lg text-app-soft">
         I started programming while writing my thesis in Electrical
         Engineering at State University of Makassar, and it became my passion.
-        Since then I&apos;ve built IoT dashboards, a learning platform, Web3
-        apps and desktop tools, and I enjoy shipping work that clients can
-        trust.
+        Since then I&apos;ve built real-time IoT dashboards at Telkom
+        Indonesia, a learning platform and driver-monitoring UI at Synapsis,
+        Web3 apps and desktop tools. Today I also run Sindigi, a software
+        house for businesses, and Asrul Store, where I sell the digital
+        products I make.
       </p>
       <ul className="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4">
         {facts.map(({ label, title, detail }) => (

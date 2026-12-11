@@ -3,7 +3,7 @@ import { dataExperience } from "../../utils/dataExperience";
 import { dataProjects } from "../../utils/dataProject";
 import { skills } from "../../utils/dataSkill";
 
-const CAREER_START_YEAR = 2021;
+const CAREER_START_YEAR = 2022;
 
 const Stats = () => {
   const items = [

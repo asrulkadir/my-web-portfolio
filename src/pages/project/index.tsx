@@ -37,7 +37,7 @@ const ProjectDetail = () => {
               {project.name}
             </h1>
             <p className="max-w-[680px] text-xl">{project.summary}</p>
-            {(project.url || project.sourceUrl) && (
+            {(project.url || project.sourceUrl || project.contactUrl) && (
               <div className="mt-2 flex flex-wrap gap-3">
                 {project.url && (
                   <a
@@ -47,6 +47,16 @@ const ProjectDetail = () => {
                     className="rounded-lg bg-app-text px-6 py-3.5 font-semibold text-white hover:bg-navy-light"
                   >
                     Visit site ↗
+                  </a>
+                )}
+                {project.contactUrl && (
+                  <a
+                    href={project.contactUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-lg bg-white px-6 py-3.5 font-semibold text-app-text hover:bg-tint"
+                  >
+                    Talk to me
                   </a>
                 )}
                 {project.sourceUrl && (
@@ -98,6 +108,25 @@ const ProjectDetail = () => {
                 <p key={paragraph}>{paragraph}</p>
               ))}
             </div>
+          </section>
+        )}
+
+        {project.services && project.services.length > 0 && (
+          <section className="mx-auto max-w-[1200px] px-8 pt-[88px]">
+            <div className="mb-8">
+              <SectionTitle>What we build</SectionTitle>
+            </div>
+            <ul className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))] gap-5">
+              {project.services.map((service) => (
+                <li
+                  key={service.title}
+                  className="rounded-2xl border border-app-line bg-white p-7"
+                >
+                  <h3 className="text-xl font-bold">{service.title}</h3>
+                  <p className="mt-1.5 text-app-soft">{service.description}</p>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

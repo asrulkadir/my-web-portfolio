@@ -10,6 +10,27 @@ export const dataProjects: IProject[] = [
     summary:
       "Software house building custom web apps, internal systems and integrations for businesses.",
     role: "Founder",
+    url: "https://sindigi.id",
+    offers: "Custom web apps, internal systems, integrations",
+    contactUrl:
+      "https://wa.me/6282238228544?text=Hi%20Asrul%2C%20I%27d%20like%20to%20talk%20about%20a%20project%20with%20Sindigi",
+    services: [
+      {
+        title: "Custom web apps",
+        description:
+          "Web applications built around how your business works, from dashboards to customer portals.",
+      },
+      {
+        title: "Internal systems",
+        description:
+          "Back offices, approval flows, reporting and monitoring tools your team uses every day.",
+      },
+      {
+        title: "Integrations",
+        description:
+          "Connect your apps to payments, messaging and third-party APIs so data flows without manual work.",
+      },
+    ],
   },
   {
     slug: "asrul-store",

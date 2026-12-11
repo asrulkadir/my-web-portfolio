@@ -19,6 +19,8 @@ export interface IProject {
   /** Optional sections: they only render when filled in. */
   problem?: string[];
   steps?: IProjectStep[];
+  services?: IProjectStep[];
+  contactUrl?: string;
   screenshots?: string[];
   learned?: IProjectStep[];
 }

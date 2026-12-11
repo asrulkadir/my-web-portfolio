@@ -6,8 +6,13 @@ export const dataExperience: IDataExperience[] = [
     Summary: "LMS features, real-time driver-monitoring UI, a shared design system, and an Electron desktop app.",
     Position: "Frontend Engineer",
     Company: "Synapsis",
-    StartDate: "Mar 2025",
+    StartDate: "Apr 2025",
     EndDate: "Mar 2026",
+    Highlights: [
+      "Cut UI development time by up to 30% with a reusable design system.",
+      "Kept sprint task completion above 90% across features, bug fixes and refactors.",
+      "Delivered multiple enterprise web apps, including an Electron desktop app.",
+    ],
     JobDescription: `Developed and enhanced core frontend features for a 
     Learning Management System (LMS), supporting scalable learning workflows and 
     role-based user access. Built interactive UI components and data visualizations for a 
@@ -25,6 +30,11 @@ export const dataExperience: IDataExperience[] = [
     Company: "Telkom Indonesia",
     StartDate: "Feb 2023",
     EndDate: "Mar 2025",
+    Highlights: [
+      "Built PPE Monitoring and Vehicle Counting dashboards using IoT devices and AI CCTV.",
+      "Kept at least 80% of automated tests passing, which reduced regressions.",
+      "Kept sprint task completion above 90% while resolving production issues.",
+    ],
     JobDescription: `Developed real-time EMS and OEE dashboards using React and TypeScript
     to support industrial IoT monitoring and data visualization. Implemented frontend
     unit testing with Jest and React Testing Library to improve application stability and
@@ -37,10 +47,14 @@ export const dataExperience: IDataExperience[] = [
   {
     id: 4,
     Summary: "Landing page, device order management and payment flow, plus REST APIs in Node.js and MongoDB.",
-    Position: "Frontend Developer",
+    Position: "Frontend / Full Stack Developer",
     Company: "Evomo",
     StartDate: "Feb 2022",
-    EndDate: "Jan 2023",
+    EndDate: "Feb 2023",
+    Highlights: [
+      "Shipped production-ready ordering and payment integration features.",
+      "Worked across OEE and EMS dashboards, Next.js and REST APIs.",
+    ],
     JobDescription: `Developed landing page and device order management features, improving
     usability and operational workflow. Integrated frontend with backend APIs and payment
     flow to enable end-to-end user transactions. Refactored UI components and standardized
@@ -54,8 +68,11 @@ export const dataExperience: IDataExperience[] = [
     Summary: "NFT app with Web3 wallets, a document generator for Pertamina, and Flip landing page upkeep.",
     Position: "Frontend Engineer (Freelance)",
     Company: "DOT Indonesia",
-    StartDate: "Jun 2022",
-    EndDate: "May 2023",
+    StartDate: "Jul 2022",
+    EndDate: "Jun 2023",
+    Highlights: [
+      "Delivered and maintained several client-facing web apps across different domains.",
+    ],
     JobDescription: `Developed and maintained the NFT Infinity web application using 
     Next.js and TypeScript, including feature enhancements and bug fixing for production
     stability. Implemented Web3 integration for wallet connection and transaction flow to 
@@ -78,7 +95,7 @@ export const dataExperience: IDataExperience[] = [
   },
   {
     id: 1,
-    Summary: "Admin back office and web app features in React, integrated with REST APIs.",
+    Summary: "Admin back office and web app features in React, integrated with REST APIs, plus REST API services in Golang.",
     Position: "Frontend Engineer (Intern)",
     Company: "Endorsaja",
     StartDate: "Nov 2021",
