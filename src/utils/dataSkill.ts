@@ -139,7 +139,7 @@ export const skillGroups: ISkillGroup[] = [
       "NestJS",
       "Express.js",
       "Golang",
-      "Payment gateway (DOKU)",
+      "Payment gateway integration",
       "Telegram Bot",
     ],
   },
