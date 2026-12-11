@@ -98,33 +98,79 @@ export const dataSkills: ISkill[] = [
   },
 ];
 
-export const skills = [
-  "HTML",
-  "CSS",
-  "Javascript",
-  "Git",
-  "React.js", 
-  "Typescript", 
-  "Next.js", 
-  "TailwindCSS", 
-  "Ant Design",
-  "Redux",
-  "Zustand",
-  "React Query",
-  "Electron",
-  "ECharts",
-  "ApexCharts",
-  "WebSocket",
-  "Jest",
-  "Sass/Scss",
-  "Styled-Components", 
-  "React Native",
-  "Node.js",
-  "NestJS",
-  "Express.js", 
-  "Prisma ORM",
-  "PostgreSQL",
-  "MongoDB",
-  "Docker",
-  "Golang", 
+export interface ISkillGroup {
+  title: string;
+  items: string[];
+}
+
+export const skillGroups: ISkillGroup[] = [
+  {
+    title: "Frontend",
+    items: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Electron",
+      "React Native",
+    ],
+  },
+  {
+    title: "Styling & UI",
+    items: ["TailwindCSS", "Ant Design", "Styled-Components", "Sass/Scss"],
+  },
+  {
+    title: "State & data",
+    items: [
+      "Redux",
+      "Zustand",
+      "React Query",
+      "WebSocket",
+      "ECharts",
+      "ApexCharts",
+    ],
+  },
+  {
+    title: "Backend",
+    items: [
+      "Node.js",
+      "NestJS",
+      "Express.js",
+      "Golang",
+      "Payment gateway (DOKU)",
+      "Telegram Bot",
+    ],
+  },
+  {
+    title: "Database",
+    items: ["PostgreSQL", "MongoDB", "Prisma ORM"],
+  },
+  {
+    title: "DevOps",
+    items: [
+      "Docker",
+      "Docker Compose",
+      "GitHub Actions (CI/CD)",
+      "Nginx",
+      "Linux / VPS",
+      "Git",
+    ],
+  },
+  {
+    title: "Testing",
+    items: ["Jest", "React Testing Library"],
+  },
+  {
+    title: "AI & Automation",
+    items: [
+      "AI-assisted development (Claude Code, Codex, OpenCode)",
+      "AI agents & automation (Hermes Agent)",
+      "LLM API integration",
+      "Prompt & context engineering",
+    ],
+  },
 ];
+
+export const skills = skillGroups.flatMap((group) => group.items);

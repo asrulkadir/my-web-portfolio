@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 const links = [
   { label: "About", to: "/#about" },
   { label: "Experience", to: "/#experience" },
+  { label: "Skills", to: "/#skills" },
   { label: "Work", to: "/#work" },
 ];
 

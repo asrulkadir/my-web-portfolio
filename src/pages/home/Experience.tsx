@@ -1,7 +1,6 @@
 import React from "react";
 import SectionTitle from "../../components/SectionTitle";
 import { dataExperience } from "../../utils/dataExperience";
-import { skills } from "../../utils/dataSkill";
 
 const Experience = () => (
   <section
@@ -36,13 +35,6 @@ const Experience = () => (
         </li>
       ))}
     </ol>
-    <ul className="mt-8 flex flex-wrap gap-2 text-[13px] font-medium">
-      {skills.map((skill) => (
-        <li key={skill} className="rounded-full bg-tint px-3.5 py-1.5">
-          {skill}
-        </li>
-      ))}
-    </ul>
   </section>
 );
 
