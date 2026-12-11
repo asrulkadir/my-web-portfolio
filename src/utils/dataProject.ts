@@ -13,8 +13,6 @@ export const dataProjects: IProject[] = [
     role: "Founder",
     url: "https://sindigi.id",
     offers: "Custom web apps, internal systems, integrations",
-    contactUrl:
-      "https://wa.me/6282238228544?text=Hi%20Asrul%2C%20I%27d%20like%20to%20talk%20about%20a%20project%20with%20Sindigi",
     services: [
       {
         title: "Custom web apps",
@@ -39,12 +37,12 @@ export const dataProjects: IProject[] = [
     name: "Asrul Store",
     category: "Digital products store",
     tagline:
-      "Source code apps and e-books: Kantongku, Edu Skeduler and a VPS deploy guide. Pay, then download instantly.",
+      "E-books, templates, scripts, source code and more. Pay, then download instantly.",
     summary:
       "A no-account store for the digital products I make. Buyers pick a product, pay, and download the file right away.",
     role: "Founder · design, frontend, backend",
     url: "https://store.asrulkadir.com",
-    offers: "Kantongku, Edu Skeduler, e-book Dari Laptop ke Server",
+    offers: "E-books, templates, scripts, source code and more",
     steps: [
       {
         title: "Browse the catalog",
