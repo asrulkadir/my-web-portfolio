@@ -47,11 +47,15 @@ const Hero = () => (
         </div>
       </div>
       <div className="max-w-[360px] flex-[1_1_280px]">
-        <img
-          src={ProfilePicture}
-          alt="Asrul Kadir"
-          className="aspect-square w-full rounded-full border-8 border-white bg-white object-cover"
-        />
+        {/* The photo is a portrait with the hair at the very top edge, so it is
+            scaled down and anchored to the bottom instead of cropped to fill. */}
+        <div className="flex aspect-square w-full items-end justify-center overflow-hidden rounded-full border-8 border-white bg-white">
+          <img
+            src={ProfilePicture}
+            alt="Asrul Kadir"
+            className="h-[92%] w-auto object-contain"
+          />
+        </div>
       </div>
     </div>
   </section>
