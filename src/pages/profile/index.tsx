@@ -59,7 +59,7 @@ const Profile = () => {
               <p className="flex items-center gap-2">
                 <GrMail /> Email
               </p>
-              <p>me@asrulkadir.com</p>
+              <p>asrulkadir.asus4@gmail.com</p>
             </div>
             <div className="flex justify-between items-center mt-2">
               <p className="flex items-center gap-2">

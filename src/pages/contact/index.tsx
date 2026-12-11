@@ -18,7 +18,7 @@ const Contact = () => {
           </p>
           <p>Desa Polewali Kecamatan Suppa Kabupaten Pinrang</p>
           <p className="font-bold text-center mb-12">91273</p>
-          <p>+62 822 3822 8544 | me@asrulkadir.com</p>
+          <p>+62 822 3822 8544 | asrulkadir.asus4@gmail.com</p>
         </div>
       </AnimatedPage>
     </Layout>

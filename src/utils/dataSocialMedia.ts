@@ -36,7 +36,7 @@ export const dataSocialMedia: ISocialMedia[] = [
   },
   {
     id: 6,
-    href: "mailto:me@asrulkadir.com",
+    href: "mailto:asrulkadir.asus4@gmail.com",
     icon: IoMdMail,
     label: "Email",
   },
