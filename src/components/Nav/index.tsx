@@ -1,80 +1,40 @@
-import React from 'react';
-import { FaHome } from 'react-icons/fa';
-import { GoPerson } from 'react-icons/go';
-import { IoMdDocument } from 'react-icons/io';
-import { ImLocation2 } from 'react-icons/im';
-import { MdWork } from 'react-icons/md';
-import { useLocation, useNavigate } from 'react-router-dom';
+import React from "react";
+import { Link } from "react-router-dom";
 
-interface NavItemProps {
-  active: boolean;
-  onClick: () => void;
-  label: string;
-  icon: React.ReactNode;
-}
+const links = [
+  { label: "About", to: "/#about" },
+  { label: "Experience", to: "/#experience" },
+  { label: "Work", to: "/#work" },
+];
 
-const NavItem = ({ active, onClick, label, icon }: NavItemProps) => (
-  <div
-    className={`p-4 w-1/5 cursor-pointer md:max-lg:px-1 md:max-lg:py-4 max-md:flex max-md:justify-center ${
-      active ? 'bg-app-bg' : 'bg-app-nav hover:bg-gray-500'
-    }`}
-    onClick={onClick}
-  >
-    <p
-      className={`text-center max-md:hidden ${
-        active ? 'text-primary font-bold' : 'text-black'
-      }`}
+const Nav = () => (
+  <header className="sticky top-0 z-10 border-b border-app-line bg-white">
+    <nav
+      aria-label="Main"
+      className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-x-6 gap-y-2 px-8 py-4"
     >
-      {label}
-    </p>
-    <p
-      className={`text-center hidden max-md:inline ${
-        active ? 'text-primary font-bold' : 'text-black'
-      }`}
-    >
-      {icon}
-    </p>
-  </div>
+      <Link to="/" className="font-display text-xl font-bold text-app-text">
+        Asrul Kadir
+      </Link>
+      <ul className="flex flex-wrap items-center gap-x-7 gap-y-2 text-sm font-medium">
+        {links.map(({ label, to }) => (
+          <li key={label} className="max-sm:hidden">
+            <Link to={to} className="text-app-text hover:text-primary-dark">
+              {label}
+            </Link>
+          </li>
+        ))}
+        <li>
+          <Link
+            to="/#contact"
+            className="rounded-lg bg-primary-dark px-5 py-2.5 text-white hover:bg-app-text"
+          >
+            Contact
+          </Link>
+        </li>
+      </ul>
+    </nav>
+  </header>
 );
-
-const Nav = () => {
-  const navigate = useNavigate();
-  const { pathname } = useLocation();
-
-  return (
-    <div className="flex bg-app-nav max-md:w-[95vw]">
-      <NavItem
-        active={pathname === '/'}
-        onClick={() => navigate('/')}
-        label="HOME"
-        icon={<FaHome />}
-      />
-      <NavItem
-        active={pathname === '/profile'}
-        onClick={() => navigate('/profile')}
-        label="PROFILE"
-        icon={<GoPerson />}
-      />
-      <NavItem
-        active={pathname === '/resume'}
-        onClick={() => navigate('/resume')}
-        label="RESUME"
-        icon={<IoMdDocument />}
-      />
-      <NavItem
-        active={pathname === '/portfolio'}
-        onClick={() => navigate('/portfolio')}
-        label="PORTFOLIO"
-        icon={<MdWork />}
-      />
-      <NavItem
-        active={pathname === '/contact'}
-        onClick={() => navigate('/contact')}
-        label="CONTACT"
-        icon={<ImLocation2 />}
-      />
-    </div>
-  );
-};
 
 export default Nav;

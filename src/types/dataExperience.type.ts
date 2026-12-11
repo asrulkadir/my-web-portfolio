@@ -5,4 +5,5 @@ export interface IDataExperience {
   StartDate: string;
   EndDate: string;
   JobDescription: string;
+  Summary: string;
 }

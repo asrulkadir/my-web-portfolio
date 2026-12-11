@@ -3,6 +3,7 @@ import { IDataExperience } from "../types/dataExperience.type";
 export const dataExperience: IDataExperience[] = [
   {
     id: 6,
+    Summary: "LMS features, real-time driver-monitoring UI, a shared design system, and an Electron desktop app.",
     Position: "Frontend Engineer",
     Company: "Synapsis",
     StartDate: "Mar 2025",
@@ -19,6 +20,7 @@ export const dataExperience: IDataExperience[] = [
   },
   {
     id: 5,
+    Summary: "Real-time EMS and OEE dashboards for industrial IoT, with Jest and React Testing Library.",
     Position: "Frontend Developer",
     Company: "Telkom Indonesia",
     StartDate: "Feb 2023",
@@ -34,6 +36,7 @@ export const dataExperience: IDataExperience[] = [
   },
   {
     id: 4,
+    Summary: "Landing page, device order management and payment flow, plus REST APIs in Node.js and MongoDB.",
     Position: "Frontend Developer",
     Company: "Evomo",
     StartDate: "Feb 2022",
@@ -48,6 +51,7 @@ export const dataExperience: IDataExperience[] = [
   },
   {
     id: 3,
+    Summary: "NFT app with Web3 wallets, a document generator for Pertamina, and Flip landing page upkeep.",
     Position: "Frontend Engineer (Freelance)",
     Company: "DOT Indonesia",
     StartDate: "Jun 2022",
@@ -63,6 +67,7 @@ export const dataExperience: IDataExperience[] = [
   },
   {
     id: 2,
+    Summary: "Company profile website with React, TypeScript and Styled-Components.",
     Position: "Frontend Developer (Intern)",
     Company: "Kawan Kerja",
     StartDate: "Feb 2022",
@@ -73,6 +78,7 @@ export const dataExperience: IDataExperience[] = [
   },
   {
     id: 1,
+    Summary: "Admin back office and web app features in React, integrated with REST APIs.",
     Position: "Frontend Engineer (Intern)",
     Company: "Endorsaja",
     StartDate: "Nov 2021",

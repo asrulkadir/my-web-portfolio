@@ -1,22 +1,18 @@
-import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import React from "react";
+import { Link } from "react-router-dom";
 
-const NotFound = () => {
-  const navigate = useNavigate();
-  return (
-    <div className="w-full h-full bg-primary text-black flex flex-col justify-center items-center fixed top-0 left-0">
-      <div className="w-1/2 mx-auto">
-        <h1 className="text-center mb-4">OPPSSSS....</h1>
-        <h1 className="text-center mb-4">PAGE NOT FOUND</h1>
-        <button
-          className="mx-auto block font-bold p-2 bg-primary cursor-pointer text-gray-100"
-          onClick={() => navigate(-1)}
-        >
-          Go Back
-        </button>
-      </div>
-    </div>
-  );
-};
+const NotFound = () => (
+  <div className="flex min-h-screen flex-col items-center justify-center gap-4 bg-primary px-8 text-center">
+    <p className="text-sm font-semibold tracking-[0.06em]">404</p>
+    <h1 className="font-display text-5xl font-bold">Page not found</h1>
+    <p className="text-lg">The page you are looking for doesn&apos;t exist.</p>
+    <Link
+      to="/"
+      className="mt-2 rounded-lg bg-app-text px-6 py-3.5 font-semibold text-white hover:bg-navy-light"
+    >
+      Back to home
+    </Link>
+  </div>
+);
 
 export default NotFound;
