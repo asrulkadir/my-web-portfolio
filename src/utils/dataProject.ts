@@ -3,6 +3,7 @@ import { IProject } from "../types/dataProject.type";
 export const dataProjects: IProject[] = [
   {
     slug: "sindigi",
+    image: `${process.env.PUBLIC_URL}/images/sindigi-cover.png`,
     name: "Sindigi",
     category: "Software house",
     tagline:
@@ -34,15 +35,16 @@ export const dataProjects: IProject[] = [
   },
   {
     slug: "asrul-store",
+    image: `${process.env.PUBLIC_URL}/images/asrul-store-cover.png`,
     name: "Asrul Store",
     category: "Digital products store",
     tagline:
-      "Expense tracker, e-books, templates and source code. Pay, then download instantly.",
+      "Source code apps and e-books: Kantongku, Edu Skeduler and a VPS deploy guide. Pay, then download instantly.",
     summary:
       "A no-account store for the digital products I make. Buyers pick a product, pay, and download the file right away.",
     role: "Founder · design, frontend, backend",
     url: "https://store.asrulkadir.com",
-    offers: "Expense tracker, e-books, templates, scripts, source code",
+    offers: "Kantongku, Edu Skeduler, e-book Dari Laptop ke Server",
     steps: [
       {
         title: "Browse the catalog",

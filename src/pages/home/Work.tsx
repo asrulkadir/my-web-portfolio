@@ -61,8 +61,7 @@ const Work = () => (
           </a>
         </div>
         <p className="mb-6 max-w-[620px] text-app-muted">
-          What I build on the side, packaged to use: source code, e-books,
-          templates and designs.
+          Apps and guides I built myself, packaged so you can use them right away: source code and e-books.
         </p>
         <ul className="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4">
           {dataStoreProducts.map((product) => (
@@ -90,7 +89,12 @@ const Work = () => (
                     {product.type}
                   </span>
                   <span className="text-lg font-bold">{product.name}</span>
-                  <span className="flex items-center justify-between text-sm">
+                  {product.description && (
+                    <span className="text-sm text-app-soft">
+                      {product.description}
+                    </span>
+                  )}
+                  <span className="mt-1 flex items-center justify-between text-sm">
                     <span className="text-app-muted">{product.price}</span>
                     <span className="font-semibold text-primary-dark">
                       View in store ↗

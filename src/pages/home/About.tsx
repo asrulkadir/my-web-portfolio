@@ -4,7 +4,7 @@ import SectionTitle from "../../components/SectionTitle";
 const facts = [
   {
     label: "EDUCATION",
-    title: "B.Eng. Electrical Engineering",
+    title: "Pendidikan Teknik Elektro",
     detail: "State University of Makassar · 2015–2020",
   },
   {
@@ -29,8 +29,8 @@ const About = () => (
     </div>
     <div className="flex min-w-0 flex-[999_1_560px] flex-col gap-8">
       <p className="text-lg text-app-soft">
-        I started programming while writing my thesis in Electrical
-        Engineering at State University of Makassar, and it became my passion.
+        I started programming while writing my thesis in Pendidikan Teknik
+        Elektro (Electrical Engineering Education) at State University of Makassar, and it became my passion.
         Since then I&apos;ve built real-time IoT dashboards at Telkom
         Indonesia, a learning platform and driver-monitoring UI at Synapsis,
         Web3 apps and desktop tools. Today I also run Sindigi, a software
