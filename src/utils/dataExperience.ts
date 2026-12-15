@@ -2,6 +2,29 @@ import { IDataExperience } from "../types/dataExperience.type";
 
 export const dataExperience: IDataExperience[] = [
   {
+    id: 7,
+    Summary: "Government web systems (e-MONEV and correspondence) and my own products, while building PT Sindigi Teknologi Nusantara.",
+    Position: "Freelance Software Engineer",
+    Company: "Independent",
+    StartDate: "Apr 2026",
+    EndDate: "Present",
+    Highlights: [
+      "Delivered a monitoring and evaluation system and a digital correspondence system for government clients.",
+      "Built and launched my own products, Edu Skeduler and Asrul Store.",
+      "Incorporated PT Sindigi Teknologi Nusantara and built its operational platform.",
+    ],
+    JobDescription: `Working as an independent software engineer, delivering web systems
+    for government clients while building my own products and company. Built a monitoring
+    and evaluation (e-MONEV) system for a regional government planning agency, covering
+    frontend, backend API, deployment, and maintenance. Developed a digital correspondence
+    system for managing incoming and outgoing letters, with document tracking. Built my own
+    products: Edu Skeduler, a school scheduling application distributed as open-source
+    source code with guides; Asrul Store, a digital product store with payment gateway
+    integration and automated delivery; and Sindigi Operational System, an internal
+    operations platform for my company. Founded PT Sindigi Teknologi Nusantara and
+    completed its legal incorporation.`,
+  },
+  {
     id: 6,
     Summary: "LMS features, real-time driver-monitoring UI, a shared design system, and an Electron desktop app.",
     Position: "Frontend Engineer",
