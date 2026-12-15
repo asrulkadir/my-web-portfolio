@@ -10,7 +10,7 @@ export const dataExperience: IDataExperience[] = [
     EndDate: "Present",
     Highlights: [
       "Delivered a monitoring and evaluation system and a digital correspondence system for government clients.",
-      "Built and launched my own products, Edu Skeduler and Asrul Store.",
+      "Built and launched my own digital store to showcase and sell my digital products.",
       "Incorporated PT Sindigi Teknologi Nusantara and built its operational platform.",
     ],
     JobDescription: `Working as an independent software engineer, delivering web systems
